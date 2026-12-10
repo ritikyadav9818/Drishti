@@ -192,4 +192,4 @@ The [offline CI workflow](.github/workflows/ci.yml) runs a deliberately scoped s
 
 ## Acknowledgements
 
-Built using open-source libraries and pretrained models from their respective authors. Groq provides the configured generation service. No repository-wide license is declared by this update; third-party assets and models retain their own terms.
+Built using open-source libraries and pretrained models from their respective authors. Groq provides the configured generation service.
