@@ -1,0 +1,35 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+backend/data/*
+!backend/data/.gitkeep
+eval/testset/docs/
+.EasyOCR/
+
+# Phase 8: the real documents are the user own files; only questions and results are tracked
+eval/real/*.png
+eval/real/*.jpg
+eval/trainset/docs/
+eval/trainset/real_test.jsonl
+eval/calibset/docs/
+eval/diag/docs/
+eval/regress/docs/
+
+# Local environments, credentials and editor files
+.env.*
+!.env.example
+venv/
+*.pyo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.coverage
+htmlcov/
+*.log
+# Private evaluation documents and local scratch results
+eval/real/*.jpeg
+eval/real/*.pdf
+eval/results/phase18/_floor9/

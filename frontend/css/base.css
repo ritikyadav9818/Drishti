@@ -1,0 +1,6 @@
+/* Minimal shared base. All visual styling comes from the reference's <style> blocks
+   (landing.css / workspace.css) and its inline styles, which are ported verbatim. */
+[hidden] { display: none !important; }   /* stands in for <sc-if>: component display rules must never override hidden */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
