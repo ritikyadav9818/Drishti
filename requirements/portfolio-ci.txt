@@ -1,0 +1,7 @@
+# Direct dependencies for the intentionally limited, model-free CI checks.
+# Not a full application lockfile.
+pytest==9.0.2
+pydantic-settings==2.14.1
+rapidfuzz==3.14.3
+PyMuPDF==1.26.7
+Pillow==12.3.0
