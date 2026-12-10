@@ -42,4 +42,4 @@ Start the server using the README. Check `/health` reports the intended device a
 
 ## Environment limits of this portfolio update
 
-Full dependency installation, live inference and API startup could not be verified in the isolated Linux/Python 3.13 environment. The full original test collection was blocked by unavailable packages. Chromium navigation was blocked by the environment; no browser screenshot or end-to-end browser pass is claimed. The recorded evaluation data are not freshly reproduced. Remote CI is pending until the files are committed to GitHub.
+Full dependency installation, live inference and API startup could not be verified in the isolated Linux/Python 3.13 environment. The full original test collection was blocked by unavailable packages. Chromium navigation was blocked by the environment; no browser screenshot or end-to-end browser pass is claimed. The recorded evaluation data are not freshly reproduced. The scoped offline CI has been successfully validated through GitHub Actions.
