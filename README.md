@@ -190,6 +190,10 @@ The [offline CI workflow](.github/workflows/ci.yml) runs a deliberately scoped s
 
 **Ritik Yadav** — B.Tech project exploring multilingual document intelligence, computer vision and evidence-grounded retrieval-augmented generation.
 
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
 ## Acknowledgements
 
 Built using open-source libraries and pretrained models from their respective authors. Groq provides the configured generation service.
