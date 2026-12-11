@@ -21,6 +21,7 @@ eval/regress/docs/
 .env.*
 !.env.example
 venv/
+env/
 *.pyo
 .DS_Store
 Thumbs.db
