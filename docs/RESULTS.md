@@ -8,6 +8,6 @@ The portfolio visuals summarize [Phase 18 report](../eval/results/phase18/report
 - Latency: 30 colloquial questions; 1,556 ms median and 1,968 ms p95, original environment. This does not predict CPU speed or future API latency.
 - The final report lists failed criteria, including incorrect flowchart answers and a correct answer refused by the OCR span check. Do not describe the system as hallucination-free.
 - The clean evaluation's threshold baseline was rescored under the recorded comparison protocol. Results across older phases may use different scorers and question sets.
-- Real-document public exports were anonymized previously, so historical scores are retained without claiming exact reproduction of private originals.
+- Public real-document evaluation exports contain redacted personal identifiers. Historical scores are retained without claiming exact reproduction of private originals.
 
 The chart is based on the stored count values; no experimental result file or frontend evaluation value has been changed.
