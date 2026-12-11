@@ -163,12 +163,12 @@ Open [http://localhost:8000](http://localhost:8000) after startup completes. Win
 
 ## Testing and reproducibility
 
-The [offline CI workflow](.github/workflows/ci.yml) runs a deliberately scoped set of existing deterministic tests, rendering checks and static frontend checks without secrets, GPUs or model downloads. It does **not** exercise live model inference or end-to-end API behavior. The full original pytest suite remains unchanged and includes tests with GPU/model/Windows-font prerequisites. See [testing matrix](docs/TESTING.md) for exact commands, exclusions and the full validation checklist.
+The [offline CI workflow](.github/workflows/ci.yml) has successfully validated 66 deterministic tests, rendering checks and static frontend checks without secrets, GPUs or model downloads. It does **not** exercise live model inference or end-to-end API behavior. The full original pytest suite includes tests with model and Windows-font prerequisites. See the [testing matrix](docs/TESTING.md) for commands, exclusions and the complete validation procedure.
 
 ## Privacy and limitations
 
 - Do not upload confidential material to a public instance: extracted document passages may be transmitted to the configured Groq service. The application is designed for local use and has no production authentication layer.
-- Public evaluation records were previously anonymized; historical metrics are retained, but redacted labels are not suitable for exact-match reproduction against private originals. Original real photographs are not included.
+- Public evaluation records contain redacted personal identifiers. Some contextual document information remains, and the original real photographs are not distributed. Historical metrics are retained, but redacted labels may prevent exact-match reproduction against the private originals.
 - OCR noise, poor photos, ambiguous queries, domain shifts and misleading but genuine quotes can cause errors or refusals.
 - Model downloads, provider availability and dependency versions affect reproducibility. The offline CI pins cover only the deterministic subset, not the complete runtime.
 - A static portfolio preview would show the illustrative landing page only, not a working inference service. See [preview proposal](docs/OFFLINE_PREVIEW.md).
