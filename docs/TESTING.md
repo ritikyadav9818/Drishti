@@ -13,7 +13,7 @@ python .github/scripts/run_offline_checks.py
 
 Prefer a separate virtual environment for the scoped dependencies. The runner explicitly selects existing deterministic verification, dataset and stored-report tests, plus five new model-free checks (syntax, sample rendering, quality primitives, local frontend references, portfolio assets and links). It uses `--noconftest` because the original global fixtures import the Groq SDK. No original tests are removed, disabled or changed. In particular, the Phase 11 font-dependent test and two Phase 18 script-aware scoring tests are outside this scope; these require the original Windows font or transliteration dependencies. Many additional original integration tests require models and/or GPU.
 
-## Full application validation (friend's machine)
+## Full application validation
 
 Use [setup instructions](SETUP.md). Test from the root with a functioning Python 3.12 environment, model downloads complete and a compatible GPU for GPU-specific assertions. Set `DEVICE=cpu` for basic CPU application smoke testing; the full suite contains tests explicitly asserting GPU usage, so CPU mode is not equivalent to a full GPU test.
 
