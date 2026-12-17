@@ -56,3 +56,9 @@ Open `/health`, `/docs` and `/workspace.html` at `http://127.0.0.1:8000`. `groq_
 - After a known-good complete installation, record `pip freeze`, Python, OS, CUDA/driver and model revisions separately. Do not commit credentials or cached personal data.
 - Historical document generation uses Windows `C:/Windows/Fonts/Nirmala.ttc`. Linux font replacement changes render geometry and therefore may change the evaluation. No font path or experiment was modified. Use the original Windows evaluation setup for faithful reproduction, and keep existing artifacts intact.
 - Do not run evaluation scripts that overwrite recorded results unless making a separate, documented experiment.
+
+## Dependency security
+
+The December 2026 local dependency maintenance updated Filelock to 4.3.0 and Setuptools to 84.1.0. Dependency consistency and runtime import checks passed. The subsequent pip-audit scan reported no known vulnerabilities in the successfully audited packages.
+
+CUDA-specific PyTorch and Torchvision builds could not be audited through PyPI. Full model-enabled inference validation remains separate from the offline CI checks. These locally tested versions do not constitute a complete runtime lockfile.
